@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manobo Cultural Knowledge System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <header class="topbar">
+        <div class="logo">
+            🌿 Manobo Cultural Knowledge System
+            <span>Preserving Indigenous Language and Culture</span>
+        </div>
+
+        <div class="status">
+            <span class="about-link" onclick="openAbout()">About</span>
+        </div>
+    </header>
+
+    <div class="main">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="about">
+                <h3>Overview</h3>
+                <p>This system allows users to explore Manobo language, rituals, and cultural knowledge using AI.</p>
+            </div>
+
+            <h3>Categories</h3>
+
+            <div class="categories">
+                <button class="cat active">Dictionary</button>
+                <button class="cat">Culture & Arts</button>
+                <button class="cat">Traditions & Rituals</button>
+                <button class="cat">Social Organization</button>
+                <button class="cat">Political & Economic</button>
+                <button class="cat">History</button>
+                <!-- <button class="cat">Songs & Oral Tradition</button> -->
+            </div>
+        </aside>
+
+        <!-- CHAT -->
+        <section class="chat-area">
+            <div class="chat-header">
+                <h2>💬 Chat</h2>
+                <button class="clear-btn" onclick="clearChat()">Clear Chat</button>
+            </div>
+
+            <div id="chatBox" class="chat-box">
+                <div class="msg bot">Maayong adlaw! Unsay imong pangutana?</div>
+
+                <div id="loader" class="msg bot" style="display:none;">
+                    <div class="typing-loader"></div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <input id="userInput" type="text" placeholder="Type your question here...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+<!-- ✅ IMAGE MODAL -->
+<div id="imgModal" class="modal" onclick="closeModal()">
+    <img id="modalImg">
+</div>
+
+<!-- ✅ ABOUT MODAL (CLEAN + SEPARATE) -->
+<div id="aboutModal" class="modal" onclick="closeAbout()">
+    <div class="about-content" onclick="event.stopPropagation()">
+
+        <h3>About</h3>
+        <p>
+            A RAG-based AI system for preserving Manobo language, rituals, and cultural knowledge 
+            through text and visual data.
+        </p>
+
+        <div class="dev-team">
+            <div class="dev">
+                <img src="/static/images/dev1.jpg">
+                <span>Dev 1</span>
+            </div>
+
+            <div class="dev">
+                <img src="/static/images/dev2.jpg">
+                <span>Dev 2</span>
+            </div>
+
+            <div class="dev">
+                <img src="/static/images/dev3.jpg">
+                <span>Dev 3</span>
+            </div>
+        </div>
+        <div class="disclaimer">
+            <small>
+                Disclaimer: The cultural information, textual references, and media assets integrated into this system were gathered from existing documented sources and are not claimed as original works of the developers. AI-generated responses are produced through retrieved contextual data and are intended solely for educational and cultural preservation purposes. The system does not claim to fully represent or replace indigenous knowledge systems or community perspectives.
+            </small>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

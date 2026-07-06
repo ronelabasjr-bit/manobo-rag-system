@@ -1,0 +1,107 @@
+{
+  "literary_arts": {
+    "riddles": [
+      {
+        "id": 1,
+        "original": "Emun edtibasan nune vasag ne edlambas ne linew.",
+        "translation": "If you cut into it, it's a bow; If you pierce it, it's a pool.",
+        "answer": {
+          "manobo": "Luvi",
+          "english": "Coconut"
+        }
+      },
+      {
+        "id": 2,
+        "original": "Kesile man guntaan heyan ne ziya nu edluwiti te zizale.",
+        "translation": "Camote, the inside of which you peel.",
+        "answer": {
+          "manobo": "Tikulan te manuk",
+          "english": "Chicken gizzard"
+        }
+      },
+      {
+        "id": 3,
+        "original": "Linew man guntaan heyan ne nelingut te ligewana.",
+        "translation": "A pool surrounded by fishing poles.",
+        "answer": {
+          "manobo": "Mata",
+          "english": "Eyes"
+        }
+      },
+      {
+        "id": 4,
+        "original": "Buntud man guntaan heyan ne emun ed-ahaan nu ne egkiramkiram da, ne emun egkewaan nu nu egkekawe nu.",
+        "translation": "A mountain which can only be dimly seen, yet you can reach it with your hand.",
+        "answer": {
+          "manobo": "Izung",
+          "english": "Nose"
+        }
+      },
+      {
+        "id": 5,
+        "original": "Uripen nu man guntaan heyan ne pinelangge nu su ebpenugitan da ke egkaan, ne sikan is tai zin ne egkeenen nu.",
+        "translation": "Your slave which you carefully feed by putting food in its mouth, its tail is what you eat.",
+        "answer": {
+          "manobo": "Gelingen he vatu",
+          "english": "Hand-operated stone corn mill"
+        }
+      }
+    ],
+
+    "proverbs": [
+      {
+        "id": 1,
+        "original": "Ke etew ne kena edlilingey te impuun din ne kena ebpekeuma diya te edtamanan din",
+        "translation": "He who does not look back to his origins will not reach his destination."
+      },
+      {
+        "id": 2,
+        "original": "Ke mevandes ne ed-ipanenew ne melaaran ke egkeruhi.",
+        "translation": "If a man walks fast and steps on a thorn, it will go in deep, but if he walks slowly, it will go in only a little."
+      }
+    ],
+
+    "songs": [
+      {
+        "id": 1,
+        "title": "Hiya Hiya Humiya",
+        "lyrics": {
+          "original": "Hiya hiya humiya, Hiya hiya humiya Nakasibungal kaw Sugay nakahedal kaw Diwata Nagapendi agapendi agapanan na kenaa sa lempaa sukana nakalanganan sa ibpangumawmaw ku Hiya hiya humiya, Hiya hiya humiya Kasabeg kaw Diwata na tingala ka dinulang Sa Diwata te insenal nga hangad ka sinamalang Isuguy ta intumbangel Na ulalangbay tangbe ka sa Tababasuk hangginan ku taleytayan ku langit Sugbukayas kaed buyangan naghigtas kaed Samayaan Hiya hiya, hiya hiya Na yamba baya man ku na si na sialan kehedalbe Na lunlun kasiungal ba Sa Ibabasuk hangginan sagbusalsagan ni anglaw Su Kalayag huyamagen ta igsindang ni nabayaw Sugtumpale kaed buyangen Hiya hiya, hiya hiya Na alambeg umawen ku su Diwata Si Pudadu a midsanled si apu na midtayedted ku Bulikanan sabang isublian na bunlagey Hiya hiya humiya, hiya hiya humiya Na wada keg pakauba na wadag pa uyagis Na Diwataa na inyumun ku densialan inangen Ay Suguy na imbayunsun ku nanad Na inundayaw na sialag umaweng ku sugmanakutendey Suguy naganahanday Diwata.",
+          "translation": "Hiya hiya humiya, hiya hiya humiya Listen, Sugay, hear Diwata Do not jinx, do not hex me Because seriously I ask over and over Hiya hiya humiya Heed, Diwata, observe this meat offering Diwata pillar, look at the food Isuguy post Look at us, Tababasuk, powerful center Because the ceremonial cockfight begins the Samayaan Hiya hiya, hiya hiya What I implore is that all of you listen, all hear Ibabasuk, powerful god, where the sun rises Because Kalayag, the merciful, is the eastward sun Maker the fighting cock our offering Hiya hiya, hiya hiya Specially call I because Diwata Grandmother of Pudadu drowned Grandmother submerged at the Bulikanan river fork Hiya hiya humiya, hiya hiya humiya No exception, none excepted Diwata representatives of all the world Suguy representing the whole world Them call I for sure assistance Suguy refuge, Diwata."
+        }
+      },
+      {
+        "id": 2,
+        "title": "Lalawag Song",
+        "lyrics": {
+          "original": "Lalawag ta minuna undit daan na ataw Na pamanrungaw harub kaw Pamangumaw ambit kay Pamahiruhiru kay dut Lalawag ta minuna Su iyampad anglaw-i Si Apu Mandalaminun mid-ubpa diya't nalakuban Iyandin-an ingkayaw't badbaran sa kad ambit dit Lalawag Na pamanrungaw harub kaw Guntaani na andaw Langguyud kayi't basbasan langguy kayi't maharuwag Wara duma nadsarigan day kakana Sikaw sa nalimu Ta sikami mga apu nu nasiulawa kay nikaw Yak Wara duma nadsarigan day Kakanu sikaw sa nalimu Ta sikamin mga apu nu nasinulawa kay nikaw Yak.",
+          "translation": "Lalawag of the beginning and of our ancestors Come and listen to our prayer Calling and praying for you We are calling for your help Lalawag of the beginning Just this day we ask again Apu Mandalaminun who dwell in the cave Who raise the magic wand to call the spirit of Lalawag Come and listen to our prayer This day we call unto thee We take untrained dogs with us As well as the trained dogs We trust no other but you Because you are the one who loves us We who are your great great grandchildren Yak We trust no other but you Because you are the one who loves us We who are your great great grandchildren Yak."
+        }
+      },
+      {
+        "id": 3,
+        "title": "Manganinay Song",
+        "lyrics": {
+          "original": "Mangnin Manganinay na baug aninaninan Sa gayagan ni tagmaing na subal ni mansil-ansil Na mansugulantay gabun na mansugtangba Yanganud sagpaayun kumiglapak na unug kumigyugabak Si Manganin Manganinay Na dimag katagataga Salagawlaw ta basiaw na digkatalinampud Sa hagkul ku balung kiwan su bata buling-buling An subpamalang ki tagmaing nad hang kap ki mayabusug Si Manganin Manganinay diyot midsulad.",
+          "translation": "I am hoping and praying to find honey by following the bees flying to their hive The bees fly in swarms like the cloud Clustering like clouds passing between the trees So I watch between the gaps I am hoping and praying Difficult it is to guess Where there are bees in hollow trees Since there is a racket because of the children in lawaan trees Trying to look for beehives built on the branches I am hoping and praying Oh that there are hives on the bent tree."
+        }
+      },
+      {
+        "id": 4,
+        "title": "Tiwa Song",
+        "lyrics": {
+          "original": "Tiwa ke plaas Tiwa Na ankey anggam buntura Tiwa Sagkarapit te idsila Tiwa Namahantul na bubungan Tiwa Ay su isaludansay ku pad Tiwa Su kana adpakahauma ka amay kun la sikan Tiwa Ankey pad inamen nu Tiwa Ta amay nu kun la siken Tiwa Ta nakuwaa't ambilut Tiwa Nakuwaan ta tupil Tiwa",
+          "translation": "Tiwa lizard Tiwa What uncle mountain Tiwa There I eat Tiwa High hill Tiwa Because I still reflect Tiwa As to what happened Tiwa Setting sun Tiwa Because if father has not arrived Tiwa Why do you still expect Tiwa Your father if he Was caught in the trap Tiwa Caught in the trap Tiwa"
+        }
+      },
+      {
+        "id": 5,
+        "title": "Udag-udagu Song",
+        "lyrics": {
+          "original": "Udag-udagu Palalahuy si nati Udag-udagu Kana da pakaluba te parampas te barubu Udag-udagu Mikiya si natinggaw Udag-udagu Migkahi si unlaping pandai ka natiya Udag-udagu Mikiya si natinggaw Udag-udagu Kana kad insa ina Udag-udagu Panalad at amay ko Udag-udagu",
+          "translation": "Udag-udagu Run running faun Udag-udagu Not visible above barubu Udag-udagu Nickered faun Udag-udagu Said stag where go you faun Udag-udagu Nickered faun Udag-udagu Do not ask mother Udag-udagu I go searching for father Udag-udagu"
+        }
+      }
+    ]
+  }
+}
